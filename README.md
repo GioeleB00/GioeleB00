@@ -2,7 +2,7 @@ Theoretical physicist by training, software engineer by profession.
 
 I build cloud software and spend my free time figuring out what my CPU is actually doing.
 
-Previously built AsyncFlow⁠￼, a distributed systems simulator featured in Python Weekly and PyCoder’s Weekly.
+Previously built AsyncFlow⁠, a distributed systems simulator featured in Python Weekly PyCoder’s Weekly and Python digest.
 
 
 ## 🌐 Links & Contact  
