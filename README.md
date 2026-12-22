@@ -1,16 +1,10 @@
-# 👋 Hi there!
+Gioele Botta
 
-I’m **Gioele Botta** ex theoretical physicist turned developer.  
-Passionate about **distributed systems**, **performance modeling**, and **open-source software**.
+Theoretical physicist by training, software engineer by profession.
 
-##  AsyncFlow  
+I build cloud software and spend my free time figuring out what my CPU is actually doing.
 
-[**AsyncFlow**](https://github.com/AsyncFlow-Sim/AsyncFlow) is my main open-source focus:  
-a scenario-driven simulator to explore scalability, reliability, and trade-offs in modern distributed systems.  
-
-Featured in *Python Weekly* and shared on X from *PythonHub*.  
-[![GitHub Repo stars](https://img.shields.io/github/stars/AsyncFlow-Sim/AsyncFlow?style=social)](https://github.com/AsyncFlow-Sim/AsyncFlow)
-
+Previously built AsyncFlow⁠￼, a distributed systems simulator featured in Python Weekly and PyCoder’s Weekly.
 
 
 ## 🌐 Links & Contact  
@@ -22,4 +16,3 @@ Featured in *Python Weekly* and shared on X from *PythonHub*.
 
 ---
 
-⭐ Always open to collaborations in open-source, research, and system design, feel free to reach out!
