@@ -1,5 +1,3 @@
-Gioele Botta
-
 Theoretical physicist by training, software engineer by profession.
 
 I build cloud software and spend my free time figuring out what my CPU is actually doing.
